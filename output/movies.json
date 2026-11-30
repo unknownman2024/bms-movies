@@ -11,7 +11,7 @@
     "Duration": "3 hrs 15 mins",
     "EventDate": "2026-11-05",
     "isNewEvent": "N",
-    "CityCount": 14,
+    "CityCount": 9,
     "DefaultEventCode": "ET00451914",
     "Variants": [
       {
@@ -19,28 +19,14 @@
         "EventCode": "ET00451914",
         "Language": "Hindi",
         "Format": "2D",
-        "CityCount": 8
+        "CityCount": 6
       },
       {
         "VariantName": "Ramayana (3D)(Hindi)",
         "EventCode": "ET00493076",
         "Language": "Hindi",
         "Format": "3D",
-        "CityCount": 10
-      },
-      {
-        "VariantName": "Ramayana (Telugu)",
-        "EventCode": "ET00518312",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 1
-      },
-      {
-        "VariantName": "Ramayana (IMAX 3D)(Hindi)",
-        "EventCode": "ET00523158",
-        "Language": "Hindi",
-        "Format": "IMAX 3D",
-        "CityCount": 1
+        "CityCount": 8
       },
       {
         "VariantName": "Ramayana (4DX 3D)(Hindi)",
@@ -55,20 +41,30 @@
         "Language": "Tamil",
         "Format": "3D",
         "CityCount": 1
-      },
+      }
+    ]
+  },
+  {
+    "Title": "Gunmaaster G9",
+    "Poster": "https://in.bmscdn.com/events/moviecard/gunmaaster-g9-et00452908-1796049831.jpg",
+    "Genres": [
+      "Action",
+      "Romantic",
+      "Thriller"
+    ],
+    "Rating": "A",
+    "Duration": "2 hrs 22 mins",
+    "EventDate": "2026-11-27",
+    "isNewEvent": "Y",
+    "CityCount": 7,
+    "DefaultEventCode": "ET00452908",
+    "Variants": [
       {
-        "VariantName": "Ramayana (Tamil)",
-        "EventCode": "ET00518313",
-        "Language": "Tamil",
+        "VariantName": "Gunmaaster G9",
+        "EventCode": "ET00452908",
+        "Language": "Hindi",
         "Format": "2D",
-        "CityCount": 1
-      },
-      {
-        "VariantName": "Ramayana (3D)(Malayalam)",
-        "EventCode": "ET00523989",
-        "Language": "Malayalam",
-        "Format": "3D",
-        "CityCount": 1
+        "CityCount": 7
       }
     ]
   },
@@ -85,7 +81,7 @@
     "Duration": "2 hrs 53 mins",
     "EventDate": "2026-11-27",
     "isNewEvent": "Y",
-    "CityCount": 13,
+    "CityCount": 6,
     "DefaultEventCode": "ET00496261",
     "Variants": [
       {
@@ -93,105 +89,7 @@
         "EventCode": "ET00496261",
         "Language": "Hindi",
         "Format": "2D",
-        "CityCount": 13
-      }
-    ]
-  },
-  {
-    "Title": "Gunmaaster G9",
-    "Poster": "https://in.bmscdn.com/events/moviecard/gunmaaster-g9-et00452908-1795964568.jpg",
-    "Genres": [
-      "Action",
-      "Romantic",
-      "Thriller"
-    ],
-    "Rating": "A",
-    "Duration": "2 hrs 22 mins",
-    "EventDate": "2026-11-27",
-    "isNewEvent": "Y",
-    "CityCount": 10,
-    "DefaultEventCode": "ET00452908",
-    "Variants": [
-      {
-        "VariantName": "Gunmaaster G9",
-        "EventCode": "ET00452908",
-        "Language": "Hindi",
-        "Format": "2D",
-        "CityCount": 10
-      }
-    ]
-  },
-  {
-    "Title": "O.M Operation Mole",
-    "Poster": "https://in.bmscdn.com/events/moviecard/om-operation-mole-et00504907-1794917904.jpg",
-    "Genres": [
-      "Action",
-      "Thriller"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 58 mins",
-    "EventDate": "2026-11-20",
-    "isNewEvent": "N",
-    "CityCount": 6,
-    "DefaultEventCode": "ET00504901",
-    "Variants": [
-      {
-        "VariantName": "O.M Operation Mole",
-        "EventCode": "ET00504901",
-        "Language": "Tamil",
-        "Format": "2D",
-        "CityCount": 2
-      },
-      {
-        "VariantName": "O.M Operation Mole (Hindi)",
-        "EventCode": "ET00504907",
-        "Language": "Hindi",
-        "Format": "2D",
-        "CityCount": 3
-      },
-      {
-        "VariantName": "O.M Operation Mole (Telugu)",
-        "EventCode": "ET00504904",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "AOT - Aakasamlo Oka Tara",
-    "Poster": "https://in.bmscdn.com/events/moviecard/aot--aakasamlo-oka-tara-et00482388-1795410463.jpg",
-    "Genres": [
-      "Drama",
-      "Romantic"
-    ],
-    "Rating": "UA13",
-    "Duration": "2 hrs 39 mins",
-    "EventDate": "2026-11-20",
-    "isNewEvent": "N",
-    "CityCount": 5,
-    "DefaultEventCode": "ET00482388",
-    "Variants": [
-      {
-        "VariantName": "AOT - Aakasamlo Oka Tara",
-        "EventCode": "ET00482388",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 3
-      },
-      {
-        "VariantName": "AOT - Aakasamlo Oka Tara (Tamil)",
-        "EventCode": "ET00526277",
-        "Language": "Tamil",
-        "Format": "2D",
-        "CityCount": 1
-      },
-      {
-        "VariantName": "AOT - Aakasamlo Oka Tara (Malayalam)",
-        "EventCode": "ET00526278",
-        "Language": "Malayalam",
-        "Format": "2D",
-        "CityCount": 1
+        "CityCount": 6
       }
     ]
   },
@@ -207,7 +105,7 @@
     "Duration": "2 hrs 34 mins",
     "EventDate": "2026-11-27",
     "isNewEvent": "Y",
-    "CityCount": 5,
+    "CityCount": 3,
     "DefaultEventCode": "ET00489093",
     "Variants": [
       {
@@ -215,60 +113,43 @@
         "EventCode": "ET00489093",
         "Language": "Telugu",
         "Format": "2D",
-        "CityCount": 5
+        "CityCount": 3
       }
     ]
   },
   {
-    "Title": "King of Salangpur",
-    "Poster": "https://in.bmscdn.com/events/moviecard/king-of-salangpur-et00519222-1790499181.jpg",
+    "Title": "AOT - Aakasamlo Oka Tara",
+    "Poster": "https://in.bmscdn.com/events/moviecard/aot--aakasamlo-oka-tara-et00482388-1795410463.jpg",
     "Genres": [
-      "Devotional",
-      "Drama"
-    ],
-    "Rating": "UA16",
-    "Duration": "1 hr 53 mins",
-    "EventDate": "2026-11-27",
-    "isNewEvent": "Y",
-    "CityCount": 4,
-    "DefaultEventCode": "ET00519222",
-    "Variants": [
-      {
-        "VariantName": "King of Salangpur",
-        "EventCode": "ET00519222",
-        "Language": "Gujarati",
-        "Format": "2D",
-        "CityCount": 4
-      }
-    ]
-  },
-  {
-    "Title": "Hail Mary",
-    "Poster": "https://in.bmscdn.com/events/moviecard/hail-mary-et00526356-1795003073.jpg",
-    "Genres": [
-      "Crime",
       "Drama",
-      "Mystery"
+      "Romantic"
     ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 32 mins",
-    "EventDate": "2026-11-26",
-    "isNewEvent": "Y",
-    "CityCount": 4,
-    "DefaultEventCode": "ET00526356",
+    "Rating": "UA13",
+    "Duration": "2 hrs 39 mins",
+    "EventDate": "2026-11-20",
+    "isNewEvent": "N",
+    "CityCount": 3,
+    "DefaultEventCode": "ET00482388",
     "Variants": [
       {
-        "VariantName": "Hail Mary",
-        "EventCode": "ET00526356",
-        "Language": "Malayalam",
+        "VariantName": "AOT - Aakasamlo Oka Tara",
+        "EventCode": "ET00482388",
+        "Language": "Telugu",
         "Format": "2D",
-        "CityCount": 4
+        "CityCount": 2
+      },
+      {
+        "VariantName": "AOT - Aakasamlo Oka Tara (Tamil)",
+        "EventCode": "ET00526277",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 1
       }
     ]
   },
   {
     "Title": "Avengers: Doomsday",
-    "Poster": "https://in.bmscdn.com/events/moviecard/avengers-doomsday-et00526317-1794895918.jpg",
+    "Poster": "https://in.bmscdn.com/events/moviecard/avengers-doomsday-et00526315-1794895911.jpg",
     "Genres": [
       "Action",
       "Adventure",
@@ -279,7 +160,7 @@
     "Duration": "2 hrs 35 mins",
     "EventDate": "2026-12-17",
     "isNewEvent": "Y",
-    "CityCount": 4,
+    "CityCount": 2,
     "DefaultEventCode": "ET00439706",
     "Variants": [
       {
@@ -287,35 +168,14 @@
         "EventCode": "ET00526315",
         "Language": "Hindi",
         "Format": "MS-Infinity Vsn 3d",
-        "CityCount": 4
+        "CityCount": 2
       },
       {
         "VariantName": "Avengers: Doomsday (MS-Infinity Vsn 3D)",
         "EventCode": "ET00526306",
         "Language": "English",
         "Format": "MS-Infinity Vsn 3d",
-        "CityCount": 4
-      },
-      {
-        "VariantName": "Avengers: Doomsday (MS - Infinity Vision 2D)(Hindi)",
-        "EventCode": "ET00526317",
-        "Language": "Hindi",
-        "Format": "MS InfVsn 2D",
         "CityCount": 2
-      },
-      {
-        "VariantName": "Avengers: Doomsday (MS - Infinity Vision)(4DX 3D)",
-        "EventCode": "ET00526320",
-        "Language": "English",
-        "Format": "MS - Inf Vsn 4DX 3D",
-        "CityCount": 1
-      },
-      {
-        "VariantName": "Avengers: Doomsday (MS - Infinity Vision)(4DX 3D)(Hindi)",
-        "EventCode": "ET00526321",
-        "Language": "Hindi",
-        "Format": "MS - Inf Vsn 4DX 3D",
-        "CityCount": 1
       },
       {
         "VariantName": "Avengers: Doomsday (MS - Infinity Vision 2D)",
@@ -323,98 +183,12 @@
         "Language": "English",
         "Format": "MS - Infinity Vision",
         "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Hexed",
-    "Poster": "https://in.bmscdn.com/events/moviecard/hexed-et00504803-1782389847.jpg",
-    "Genres": [
-      "Adventure",
-      "Animation",
-      "Comedy",
-      "Family",
-      "Fantasy"
-    ],
-    "Rating": "UA13",
-    "Duration": "1 hr 43 mins",
-    "EventDate": "2026-11-27",
-    "isNewEvent": "Y",
-    "CityCount": 4,
-    "DefaultEventCode": "ET00504799",
-    "Variants": [
+      },
       {
-        "VariantName": "Hexed",
-        "EventCode": "ET00504799",
+        "VariantName": "Avengers: Doomsday (MS - Infinity Vision)(4DX 3D)",
+        "EventCode": "ET00526320",
         "Language": "English",
-        "Format": "2D",
-        "CityCount": 2
-      },
-      {
-        "VariantName": "Hexed (3D Hindi)",
-        "EventCode": "ET00526420",
-        "Language": "Hindi",
-        "Format": "3D",
-        "CityCount": 3
-      },
-      {
-        "VariantName": "Hexed (Hindi)",
-        "EventCode": "ET00504803",
-        "Language": "Hindi",
-        "Format": "2D",
-        "CityCount": 2
-      },
-      {
-        "VariantName": "Hexed (3D)",
-        "EventCode": "ET00526419",
-        "Language": "English",
-        "Format": "3D",
-        "CityCount": 2
-      },
-      {
-        "VariantName": "Hexed (4DX 3D)",
-        "EventCode": "ET00526441",
-        "Language": "English",
-        "Format": "4DX 3D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Godzilla Minus Zero",
-    "Poster": "https://in.bmscdn.com/events/moviecard/godzilla-minus-zero-et00526353-1795001422.jpg",
-    "Genres": [
-      "Action",
-      "Adventure",
-      "Horror",
-      "Thriller"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 20 mins",
-    "EventDate": "2026-11-20",
-    "isNewEvent": "N",
-    "CityCount": 3,
-    "DefaultEventCode": "ET00524518",
-    "Variants": [
-      {
-        "VariantName": "Godzilla Minus Zero",
-        "EventCode": "ET00524518",
-        "Language": "Japanese",
-        "Format": "2D",
-        "CityCount": 3
-      },
-      {
-        "VariantName": "Godzilla Minus Zero (IMAX 2D)",
-        "EventCode": "ET00526353",
-        "Language": "Japanese",
-        "Format": "IMAX 2D",
-        "CityCount": 1
-      },
-      {
-        "VariantName": "Godzilla Minus Zero (4DX)",
-        "EventCode": "ET00526438",
-        "Language": "Japanese",
-        "Format": "4DX",
+        "Format": "MS - Inf Vsn 4DX 3D",
         "CityCount": 1
       }
     ]
@@ -430,7 +204,7 @@
     "Duration": "2 hrs 57 mins",
     "EventDate": "2026-11-27",
     "isNewEvent": "Y",
-    "CityCount": 3,
+    "CityCount": 2,
     "DefaultEventCode": "ET00526232",
     "Variants": [
       {
@@ -438,30 +212,180 @@
         "EventCode": "ET00526232",
         "Language": "English",
         "Format": "2D",
-        "CityCount": 3
+        "CityCount": 2
       }
     ]
   },
   {
-    "Title": "Focker-In-Law",
-    "Poster": "https://in.bmscdn.com/events/moviecard/focker-in-law-et00504811-1782391478.jpg",
+    "Title": "Godzilla Minus Zero",
+    "Poster": "https://in.bmscdn.com/events/moviecard/godzilla-minus-zero-et00524518-1793193023.jpg",
     "Genres": [
-      "Comedy",
-      "Drama"
+      "Action",
+      "Adventure",
+      "Horror",
+      "Thriller"
     ],
-    "Rating": "A",
-    "Duration": "1 hr 45 mins",
-    "EventDate": "2026-11-27",
-    "isNewEvent": "Y",
-    "CityCount": 3,
-    "DefaultEventCode": "ET00504811",
+    "Rating": "UA16",
+    "Duration": "2 hrs 20 mins",
+    "EventDate": "2026-11-20",
+    "isNewEvent": "N",
+    "CityCount": 2,
+    "DefaultEventCode": "ET00524518",
     "Variants": [
       {
-        "VariantName": "Focker-In-Law",
-        "EventCode": "ET00504811",
+        "VariantName": "Godzilla Minus Zero",
+        "EventCode": "ET00524518",
+        "Language": "Japanese",
+        "Format": "2D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Godzilla Minus Zero (4DX)",
+        "EventCode": "ET00526438",
+        "Language": "Japanese",
+        "Format": "4DX",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Hexed",
+    "Poster": "https://in.bmscdn.com/events/moviecard/hexed-et00526420-1795532136.jpg",
+    "Genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "Rating": "UA13",
+    "Duration": "1 hr 43 mins",
+    "EventDate": "2026-11-27",
+    "isNewEvent": "Y",
+    "CityCount": 2,
+    "DefaultEventCode": "ET00504799",
+    "Variants": [
+      {
+        "VariantName": "Hexed",
+        "EventCode": "ET00504799",
         "Language": "English",
         "Format": "2D",
-        "CityCount": 3
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Hexed (3D Hindi)",
+        "EventCode": "ET00526420",
+        "Language": "Hindi",
+        "Format": "3D",
+        "CityCount": 2
+      },
+      {
+        "VariantName": "Hexed (3D)",
+        "EventCode": "ET00526419",
+        "Language": "English",
+        "Format": "3D",
+        "CityCount": 2
+      }
+    ]
+  },
+  {
+    "Title": "MaatruBhumi: May War Rest in Peace",
+    "Poster": "https://in.bmscdn.com/events/moviecard/maatrubhumi-may-war-rest-in-peace-et00452351-1773748879.jpg",
+    "Genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 34 mins",
+    "EventDate": "2026-12-04",
+    "isNewEvent": "Y",
+    "CityCount": 2,
+    "DefaultEventCode": "ET00452351",
+    "Variants": [
+      {
+        "VariantName": "MaatruBhumi: May War Rest in Peace",
+        "EventCode": "ET00452351",
+        "Language": "Hindi",
+        "Format": "2D",
+        "CityCount": 2
+      }
+    ]
+  },
+  {
+    "Title": "Eetha",
+    "Poster": "https://in.bmscdn.com/events/moviecard/eetha-et00502500-1795508647.jpg",
+    "Genres": [
+      "Drama",
+      "Musical"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 52 mins",
+    "EventDate": "2026-12-04",
+    "isNewEvent": "Y",
+    "CityCount": 2,
+    "DefaultEventCode": "ET00502500",
+    "Variants": [
+      {
+        "VariantName": "Eetha",
+        "EventCode": "ET00502500",
+        "Language": "Hindi",
+        "Format": "2D",
+        "CityCount": 2
+      }
+    ]
+  },
+  {
+    "Title": "O.M Operation Mole",
+    "Poster": "https://in.bmscdn.com/events/moviecard/om-operation-mole-et00504904-1794917919.jpg",
+    "Genres": [
+      "Action",
+      "Thriller"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 58 mins",
+    "EventDate": "2026-11-20",
+    "isNewEvent": "N",
+    "CityCount": 2,
+    "DefaultEventCode": "ET00504901",
+    "Variants": [
+      {
+        "VariantName": "O.M Operation Mole",
+        "EventCode": "ET00504901",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "O.M Operation Mole (Telugu)",
+        "EventCode": "ET00504904",
+        "Language": "Telugu",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Hail Mary",
+    "Poster": "https://in.bmscdn.com/events/moviecard/hail-mary-et00526356-1795003073.jpg",
+    "Genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 32 mins",
+    "EventDate": "2026-11-26",
+    "isNewEvent": "Y",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00526356",
+    "Variants": [
+      {
+        "VariantName": "Hail Mary",
+        "EventCode": "ET00526356",
+        "Language": "Malayalam",
+        "Format": "2D",
+        "CityCount": 1
       }
     ]
   },
@@ -476,7 +400,7 @@
     "Duration": "2 hrs 43 mins",
     "EventDate": "2026-11-19",
     "isNewEvent": "N",
-    "CityCount": 2,
+    "CityCount": 1,
     "DefaultEventCode": "ET00506990",
     "Variants": [
       {
@@ -484,78 +408,31 @@
         "EventCode": "ET00506990",
         "Language": "Telugu",
         "Format": "2D",
-        "CityCount": 2
+        "CityCount": 1
       }
     ]
   },
   {
-    "Title": "Ruff and Tuff Kanya",
-    "Poster": "https://in.bmscdn.com/events/moviecard/ruff-and-tuff-kanya-et00523472-1794830080.jpg",
+    "Title": "Sadhak Bamakhyapa",
+    "Poster": "https://in.bmscdn.com/events/moviecard/sadhak-bamakhyapa-et00438080-1789295948.jpg",
     "Genres": [
-      "Comedy",
-      "Drama",
-      "Romantic"
+      "Biography",
+      "Devotional",
+      "Drama"
     ],
     "Rating": "UA13",
-    "Duration": "2 hrs 8 mins",
+    "Duration": "3 hrs 15 mins",
     "EventDate": "2026-11-20",
     "isNewEvent": "N",
-    "CityCount": 2,
-    "DefaultEventCode": "ET00523472",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00438080",
     "Variants": [
       {
-        "VariantName": "Ruff and Tuff Kanya",
-        "EventCode": "ET00523472",
-        "Language": "Gujarati",
+        "VariantName": "Sadhak Bamakhyapa",
+        "EventCode": "ET00438080",
+        "Language": "Bengali",
         "Format": "2D",
-        "CityCount": 2
-      }
-    ]
-  },
-  {
-    "Title": "Drishyam The Conclusion",
-    "Poster": "https://in.bmscdn.com/events/moviecard/drishyam-the-conclusion-et00477911-1793796057.jpg",
-    "Genres": [
-      "Drama",
-      "Mystery",
-      "Thriller"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 30 mins",
-    "EventDate": "2026-10-02",
-    "isNewEvent": "N",
-    "CityCount": 2,
-    "DefaultEventCode": "ET00477911",
-    "Variants": [
-      {
-        "VariantName": "Drishyam The Conclusion",
-        "EventCode": "ET00477911",
-        "Language": "Hindi",
-        "Format": "2D",
-        "CityCount": 2
-      }
-    ]
-  },
-  {
-    "Title": "Udta Teer",
-    "Poster": "https://in.bmscdn.com/events/moviecard/udta-teer-et00495822-1793796439.jpg",
-    "Genres": [
-      "Action",
-      "Comedy"
-    ],
-    "Rating": "UA13",
-    "Duration": "2 hrs 17 mins",
-    "EventDate": "2026-10-23",
-    "isNewEvent": "N",
-    "CityCount": 2,
-    "DefaultEventCode": "ET00495822",
-    "Variants": [
-      {
-        "VariantName": "Udta Teer",
-        "EventCode": "ET00495822",
-        "Language": "Hindi",
-        "Format": "2D",
-        "CityCount": 2
+        "CityCount": 1
       }
     ]
   },
@@ -570,7 +447,7 @@
     "Duration": "1 hr 55 mins",
     "EventDate": "2026-10-30",
     "isNewEvent": "N",
-    "CityCount": 2,
+    "CityCount": 1,
     "DefaultEventCode": "ET00519811",
     "Variants": [
       {
@@ -578,218 +455,29 @@
         "EventCode": "ET00519811",
         "Language": "Hindi",
         "Format": "2D",
-        "CityCount": 2
+        "CityCount": 1
       }
     ]
   },
   {
-    "Title": "Doraemon: Castle of the Undersea Devil",
-    "Poster": "https://in.bmscdn.com/events/moviecard/doraemon-castle-of-the-undersea-devil-et00507337-1783929521.jpg",
+    "Title": "Dholi",
+    "Poster": "https://in.bmscdn.com/events/moviecard/dholi-et00526416-1795516398.jpg",
     "Genres": [
-      "Adventure",
-      "Animation",
-      "Comedy",
-      "Family",
-      "Fantasy"
+      "Drama",
+      "Social"
     ],
     "Rating": "U",
-    "Duration": "1 hr 41 mins",
-    "EventDate": "2026-10-02",
-    "isNewEvent": "N",
-    "CityCount": 2,
-    "DefaultEventCode": "ET00507337",
-    "Variants": [
-      {
-        "VariantName": "Doraemon: Castle of the Undersea Devil",
-        "EventCode": "ET00507337",
-        "Language": "Hindi",
-        "Format": "2D",
-        "CityCount": 2
-      }
-    ]
-  },
-  {
-    "Title": "Cosmic Samson",
-    "Poster": "https://in.bmscdn.com/events/moviecard/cosmic-samson-et00525197-1793708592.jpg",
-    "Genres": [
-      "Action",
-      "Fantasy"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 2 mins",
-    "EventDate": "2026-11-27",
-    "isNewEvent": "Y",
-    "CityCount": 2,
-    "DefaultEventCode": "ET00525197",
-    "Variants": [
-      {
-        "VariantName": "Cosmic Samson",
-        "EventCode": "ET00525197",
-        "Language": "Malayalam",
-        "Format": "2D",
-        "CityCount": 2
-      }
-    ]
-  },
-  {
-    "Title": "Kankana",
-    "Poster": "https://in.bmscdn.com/events/moviecard/kankana-et00511721-1795165642.jpg",
-    "Genres": [
-      "Fantasy",
-      "Horror",
-      "Thriller"
-    ],
-    "Rating": "A",
-    "Duration": "1 hr 24 mins",
-    "EventDate": "2026-11-20",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00511721",
-    "Variants": [
-      {
-        "VariantName": "Kankana",
-        "EventCode": "ET00511721",
-        "Language": "Odia",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Apsara",
-    "Poster": "https://in.bmscdn.com/events/moviecard/apsara-et00526352-1795068137.jpg",
-    "Genres": [
-      "Drama",
-      "Romantic"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 16 mins",
+    "Duration": "1 hr 26 mins",
     "EventDate": "2026-11-27",
     "isNewEvent": "Y",
     "CityCount": 1,
-    "DefaultEventCode": "ET00526352",
+    "DefaultEventCode": "ET00526416",
     "Variants": [
       {
-        "VariantName": "Apsara",
-        "EventCode": "ET00526352",
-        "Language": "Odia",
+        "VariantName": "Dholi",
+        "EventCode": "ET00526416",
+        "Language": "Garhwali",
         "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Dad's Little Friend",
-    "Poster": "https://in.bmscdn.com/events/moviecard/dad-s-little-friend-et00526414-1795526303.jpg",
-    "Genres": [
-      "Drama",
-      "Family"
-    ],
-    "Rating": "UA13",
-    "Duration": "2 hrs 16 mins",
-    "EventDate": "2026-11-27",
-    "isNewEvent": "Y",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00526414",
-    "Variants": [
-      {
-        "VariantName": "Dad's Little Friend",
-        "EventCode": "ET00526414",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Sanjog",
-    "Poster": "https://in.bmscdn.com/events/moviecard/sanjog-et00522586-1792135662.jpg",
-    "Genres": [
-      "Comedy",
-      "Family",
-      "Romantic"
-    ],
-    "Rating": "UA13",
-    "Duration": "2 hrs 5 mins",
-    "EventDate": "2026-11-27",
-    "isNewEvent": "Y",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00522586",
-    "Variants": [
-      {
-        "VariantName": "Sanjog",
-        "EventCode": "ET00522586",
-        "Language": "Punjabi",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Nanna Kutty",
-    "Poster": "https://in.bmscdn.com/events/moviecard/nanna-kutty-et00526417-1795615198.jpg",
-    "Genres": [
-      "Drama",
-      "Family"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 14 mins",
-    "EventDate": "2026-11-27",
-    "isNewEvent": "Y",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00526417",
-    "Variants": [
-      {
-        "VariantName": "Nanna Kutty",
-        "EventCode": "ET00526417",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Dune: Part Three",
-    "Poster": "https://in.bmscdn.com/events/moviecard/dune-part-three-et00526290-1794657062.jpg",
-    "Genres": [
-      "Action",
-      "Adventure",
-      "Drama",
-      "Sci-Fi"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 30 mins",
-    "EventDate": "2026-12-18",
-    "isNewEvent": "Y",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00491771",
-    "Variants": [
-      {
-        "VariantName": "Dune: Part Three",
-        "EventCode": "ET00491771",
-        "Language": "English",
-        "Format": "2D",
-        "CityCount": 1
-      },
-      {
-        "VariantName": "Dune: Part Three (IMAX 2D)",
-        "EventCode": "ET00526290",
-        "Language": "English",
-        "Format": "IMAX 2D",
-        "CityCount": 1
-      },
-      {
-        "VariantName": "Dune: Part Three (4DX)",
-        "EventCode": "ET00526391",
-        "Language": "English",
-        "Format": "4DX",
-        "CityCount": 1
-      },
-      {
-        "VariantName": "Dune: Part Three (4DX)(Hindi)",
-        "EventCode": "ET00526393",
-        "Language": "Hindi",
-        "Format": "4DX",
         "CityCount": 1
       }
     ]
@@ -821,23 +509,47 @@
     ]
   },
   {
-    "Title": "Wildwood",
-    "Poster": "https://in.bmscdn.com/events/moviecard/wildwood-et00516584-1789022312.jpg",
+    "Title": "Dune: Part Three",
+    "Poster": "https://in.bmscdn.com/events/moviecard/dune-part-three-et00526391-1795220024.jpg",
     "Genres": [
+      "Action",
       "Adventure",
-      "Animation",
-      "Fantasy"
+      "Drama",
+      "Sci-Fi"
     ],
-    "Rating": "UA13",
-    "Duration": "2 hrs 10 mins",
-    "EventDate": "2026-11-13",
-    "isNewEvent": "N",
+    "Rating": "UA16",
+    "Duration": "2 hrs 30 mins",
+    "EventDate": "2026-12-18",
+    "isNewEvent": "Y",
     "CityCount": 1,
-    "DefaultEventCode": "ET00516584",
+    "DefaultEventCode": "ET00491771",
     "Variants": [
       {
-        "VariantName": "Wildwood",
-        "EventCode": "ET00516584",
+        "VariantName": "Dune: Part Three (4DX)",
+        "EventCode": "ET00526391",
+        "Language": "English",
+        "Format": "4DX",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Focker-In-Law",
+    "Poster": "https://in.bmscdn.com/events/moviecard/focker-in-law-et00504811-1782391478.jpg",
+    "Genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "Rating": "A",
+    "Duration": "1 hr 45 mins",
+    "EventDate": "2026-11-27",
+    "isNewEvent": "Y",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00504811",
+    "Variants": [
+      {
+        "VariantName": "Focker-In-Law",
+        "EventCode": "ET00504811",
         "Language": "English",
         "Format": "2D",
         "CityCount": 1
@@ -845,71 +557,24 @@
     ]
   },
   {
-    "Title": "Chaal Jeevi Laiye",
-    "Poster": "https://in.bmscdn.com/events/moviecard/chaal-jeevi-laiye-et00093811-15-10-2020-02-46-21.jpg",
+    "Title": "Sanjog",
+    "Poster": "https://in.bmscdn.com/events/moviecard/sanjog-et00522586-1792135662.jpg",
     "Genres": [
       "Comedy",
-      "Drama"
-    ],
-    "Rating": "U",
-    "Duration": "2 hrs 17 mins",
-    "EventDate": "2019-02-01",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00093811",
-    "Variants": [
-      {
-        "VariantName": "Chaal Jeevi Laiye",
-        "EventCode": "ET00093811",
-        "Language": "Gujarati",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Sadhak Bamakhyapa",
-    "Poster": "https://in.bmscdn.com/events/moviecard/sadhak-bamakhyapa-et00438080-1789295948.jpg",
-    "Genres": [
-      "Biography",
-      "Devotional",
-      "Drama"
-    ],
-    "Rating": "UA13",
-    "Duration": "3 hrs 15 mins",
-    "EventDate": "2026-11-20",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00438080",
-    "Variants": [
-      {
-        "VariantName": "Sadhak Bamakhyapa",
-        "EventCode": "ET00438080",
-        "Language": "Bengali",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Desamuduru",
-    "Poster": "https://in.bmscdn.com/events/moviecard/desamuduru-et00002682-1680501678.jpg",
-    "Genres": [
-      "Action",
-      "Drama",
+      "Family",
       "Romantic"
     ],
-    "Rating": "UA",
-    "Duration": "2 hrs 55 mins",
-    "EventDate": "2007-01-12",
-    "isNewEvent": "N",
+    "Rating": "UA13",
+    "Duration": "2 hrs 5 mins",
+    "EventDate": "2026-11-27",
+    "isNewEvent": "Y",
     "CityCount": 1,
-    "DefaultEventCode": "ET00002682",
+    "DefaultEventCode": "ET00522586",
     "Variants": [
       {
-        "VariantName": "Desamuduru",
-        "EventCode": "ET00002682",
-        "Language": "Telugu",
+        "VariantName": "Sanjog",
+        "EventCode": "ET00522586",
+        "Language": "Punjabi",
         "Format": "2D",
         "CityCount": 1
       }
@@ -939,210 +604,23 @@
     ]
   },
   {
-    "Title": "Scene",
-    "Poster": "https://in.bmscdn.com/events/moviecard/scene-et00516631-1793771165.jpg",
-    "Genres": [
-      "Action",
-      "Comedy",
-      "Drama"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 29 mins",
-    "EventDate": "2026-11-06",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00516631",
-    "Variants": [
-      {
-        "VariantName": "Scene",
-        "EventCode": "ET00516631",
-        "Language": "Tamil",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Sathyavan Savithiri",
-    "Poster": "https://in.bmscdn.com/events/moviecard/sathyavan-savithiri-et00522599-1792070672.jpg",
-    "Genres": [
-      "Crime",
-      "Drama",
-      "Thriller"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 16 mins",
-    "EventDate": "2026-11-20",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00522599",
-    "Variants": [
-      {
-        "VariantName": "Sathyavan Savithiri",
-        "EventCode": "ET00522599",
-        "Language": "Tamil",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Jailer 2",
-    "Poster": "https://in.bmscdn.com/events/moviecard/jailer-2-et00518674-1793799981.jpg",
-    "Genres": [
-      "Action",
-      "Thriller"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 45 mins",
-    "EventDate": "2026-10-15",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00518674",
-    "Variants": [
-      {
-        "VariantName": "Jailer 2",
-        "EventCode": "ET00518674",
-        "Language": "Tamil",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Delivery Boy",
-    "Poster": "https://in.bmscdn.com/events/moviecard/delivery-boy-et00507268-1791011706.jpg",
-    "Genres": [
-      "Action",
-      "Drama"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 4 mins",
-    "EventDate": "2026-11-27",
-    "isNewEvent": "Y",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00507268",
-    "Variants": [
-      {
-        "VariantName": "Delivery Boy",
-        "EventCode": "ET00507268",
-        "Language": "Tamil",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Thiruvilaiyadal",
-    "Poster": "https://in.bmscdn.com/events/moviecard/thiruvilaiyadal-et00526406-1795349326.jpg",
+    "Title": "The 1979",
+    "Poster": "https://in.bmscdn.com/events/moviecard/the-1979-et00524643-1793344956.jpg",
     "Genres": [
       "Drama",
-      "Mythological"
+      "Period"
     ],
-    "Rating": "U",
-    "Duration": "2 hrs 34 mins",
-    "EventDate": "1965-07-31",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00526406",
-    "Variants": [
-      {
-        "VariantName": "Thiruvilaiyadal",
-        "EventCode": "ET00526406",
-        "Language": "Tamil",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Niram",
-    "Poster": "https://in.bmscdn.com/events/moviecard/niram-et00470973-1763980656.jpg",
-    "Genres": [
-      "Crime",
-      "Mystery",
-      "Thriller"
-    ],
-    "Rating": "UA13",
-    "Duration": "2 hrs 6 mins",
+    "Rating": "UA16",
+    "Duration": "1 hr 47 mins",
     "EventDate": "2026-11-27",
     "isNewEvent": "Y",
     "CityCount": 1,
-    "DefaultEventCode": "ET00470973",
+    "DefaultEventCode": "ET00524643",
     "Variants": [
       {
-        "VariantName": "Niram",
-        "EventCode": "ET00470973",
-        "Language": "Tamil",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Sautela Sapoot",
-    "Poster": "https://in.bmscdn.com/events/moviecard/sautela-sapoot-et00526293-1794721016.jpg",
-    "Genres": [
-      "Drama"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 36 mins",
-    "EventDate": "2026-11-16",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00526293",
-    "Variants": [
-      {
-        "VariantName": "Sautela Sapoot",
-        "EventCode": "ET00526293",
-        "Language": "Bhojpuri",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Prempaatta",
-    "Poster": "https://in.bmscdn.com/events/moviecard/prempaatta-et00524725-1793358736.jpg",
-    "Genres": [
-      "Comedy",
-      "Romantic"
-    ],
-    "Rating": "UA13",
-    "Duration": "2 hrs 8 mins",
-    "EventDate": "2026-11-27",
-    "isNewEvent": "Y",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00524725",
-    "Variants": [
-      {
-        "VariantName": "Prempaatta",
-        "EventCode": "ET00524725",
-        "Language": "Malayalam",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Pratap",
-    "Poster": "https://in.bmscdn.com/events/moviecard/pratap-et00524867-1794908639.jpg",
-    "Genres": [
-      "Crime",
-      "Suspense",
-      "Thriller"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 21 mins",
-    "EventDate": "2026-11-20",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00524867",
-    "Variants": [
-      {
-        "VariantName": "Pratap",
-        "EventCode": "ET00524867",
-        "Language": "Hindi",
+        "VariantName": "The 1979",
+        "EventCode": "ET00524643",
+        "Language": "Kannada",
         "Format": "2D",
         "CityCount": 1
       }
