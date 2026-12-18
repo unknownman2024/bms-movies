@@ -199,7 +199,7 @@ if __name__ == "__main__":
     all_movies = {}
     all_venues = {}
 
-    with open("allbmscitiesflat.json", "r", encoding="utf-8") as f:
+    with open("citiesbms.json", "r", encoding="utf-8") as f:
         city_slugs = [city["RegionSlug"] for city in json.load(f)]
 
     fetched = safe_load("citiesfetched.json")
