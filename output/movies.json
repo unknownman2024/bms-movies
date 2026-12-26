@@ -10,7 +10,7 @@
     "Duration": "3 hrs 17 mins",
     "EventDate": "2026-12-24",
     "isNewEvent": "Y",
-    "CityCount": 10,
+    "CityCount": 19,
     "DefaultEventCode": "ET00455480",
     "Variants": [
       {
@@ -18,7 +18,14 @@
         "EventCode": "ET00455480",
         "Language": "Hindi",
         "Format": "2D",
-        "CityCount": 10
+        "CityCount": 17
+      },
+      {
+        "VariantName": "King (Tamil)",
+        "EventCode": "ET00526666",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 2
       },
       {
         "VariantName": "King (Telugu)",
@@ -31,7 +38,7 @@
   },
   {
     "Title": "Avengers: Doomsday",
-    "Poster": "https://in.bmscdn.com/events/moviecard/avengers-doomsday-et00526289-1796383622.jpg",
+    "Poster": "https://in.bmscdn.com/events/moviecard/avengers-doomsday-et00526347-1796383863.jpg",
     "Genres": [
       "Action",
       "Adventure",
@@ -42,7 +49,7 @@
     "Duration": "2 hrs 31 mins",
     "EventDate": "2026-12-17",
     "isNewEvent": "N",
-    "CityCount": 5,
+    "CityCount": 11,
     "DefaultEventCode": "ET00439706",
     "Variants": [
       {
@@ -57,14 +64,63 @@
         "EventCode": "ET00526347",
         "Language": "Hindi",
         "Format": "3D",
-        "CityCount": 3
+        "CityCount": 8
       },
       {
         "VariantName": "Avengers: Doomsday (3D)",
         "EventCode": "ET00526289",
         "Language": "English",
         "Format": "3D",
+        "CityCount": 6
+      },
+      {
+        "VariantName": "Avengers: Doomsday (Hindi)",
+        "EventCode": "ET00508619",
+        "Language": "Hindi",
+        "Format": "2D",
         "CityCount": 2
+      },
+      {
+        "VariantName": "Avengers: Doomsday (Telugu)",
+        "EventCode": "ET00508621",
+        "Language": "Telugu",
+        "Format": "2D",
+        "CityCount": 2
+      },
+      {
+        "VariantName": "Avengers: Doomsday (MS-Infinity Vsn 3D)",
+        "EventCode": "ET00526306",
+        "Language": "English",
+        "Format": "MS INFVSN 3D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Avengers: Doomsday (MS-Infinity Vsn 3D)(Tamil)",
+        "EventCode": "ET00526312",
+        "Language": "Tamil",
+        "Format": "MS INFVSN 3D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Avengers: Doomsday (3D)(Tamil)",
+        "EventCode": "ET00526291",
+        "Language": "Tamil",
+        "Format": "3D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Avengers: Doomsday (MS - Infinity Vision 2D)",
+        "EventCode": "ET00526287",
+        "Language": "English",
+        "Format": "MS INFVSN 2D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Avengers: Doomsday (Tamil)",
+        "EventCode": "ET00508620",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 1
       },
       {
         "VariantName": "Avengers: Doomsday (3D)(Telugu)",
@@ -74,34 +130,11 @@
         "CityCount": 1
       },
       {
-        "VariantName": "Avengers: Doomsday (Hindi)",
-        "EventCode": "ET00508619",
-        "Language": "Hindi",
-        "Format": "2D",
+        "VariantName": "Avengers: Doomsday (MS InfVsn EPIQ 3D)",
+        "EventCode": "ET00526387",
+        "Language": "English",
+        "Format": "MS InfVsn EPIQ 3D",
         "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Dada",
-    "Poster": "https://in.bmscdn.com/events/moviecard/dada-et00519984-1790747776.jpg",
-    "Genres": [
-      "Action",
-      "Drama"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 40 mins",
-    "EventDate": "2026-12-24",
-    "isNewEvent": "Y",
-    "CityCount": 4,
-    "DefaultEventCode": "ET00519984",
-    "Variants": [
-      {
-        "VariantName": "Dada",
-        "EventCode": "ET00519984",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 4
       }
     ]
   },
@@ -116,13 +149,84 @@
     "Duration": "2 hrs 52 mins",
     "EventDate": "2026-12-04",
     "isNewEvent": "N",
-    "CityCount": 3,
+    "CityCount": 6,
     "DefaultEventCode": "ET00502500",
     "Variants": [
       {
         "VariantName": "Eetha",
         "EventCode": "ET00502500",
         "Language": "Hindi",
+        "Format": "2D",
+        "CityCount": 6
+      }
+    ]
+  },
+  {
+    "Title": "Irandu Vaanam",
+    "Poster": "https://in.bmscdn.com/events/moviecard/irandu-vaanan-et00518849-1790241926.jpg",
+    "Genres": [
+      "Drama",
+      "Romantic"
+    ],
+    "Rating": "UA13",
+    "Duration": "2 hrs 38 mins",
+    "EventDate": "2026-12-25",
+    "isNewEvent": "Y",
+    "CityCount": 3,
+    "DefaultEventCode": "ET00518849",
+    "Variants": [
+      {
+        "VariantName": "Irandu Vaanam",
+        "EventCode": "ET00518849",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 3
+      }
+    ]
+  },
+  {
+    "Title": "Athimanoharam",
+    "Poster": "https://in.bmscdn.com/events/moviecard/athimanoharam-et00524933-1793598992.jpg",
+    "Genres": [
+      "Crime",
+      "Drama",
+      "Family",
+      "Thriller"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 59 mins",
+    "EventDate": "2026-12-24",
+    "isNewEvent": "Y",
+    "CityCount": 3,
+    "DefaultEventCode": "ET00524933",
+    "Variants": [
+      {
+        "VariantName": "Athimanoharam",
+        "EventCode": "ET00524933",
+        "Language": "Malayalam",
+        "Format": "2D",
+        "CityCount": 3
+      }
+    ]
+  },
+  {
+    "Title": "Dada",
+    "Poster": "https://in.bmscdn.com/events/moviecard/dada-et00519984-1790747776.jpg",
+    "Genres": [
+      "Action",
+      "Drama"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 40 mins",
+    "EventDate": "2026-12-24",
+    "isNewEvent": "Y",
+    "CityCount": 3,
+    "DefaultEventCode": "ET00519984",
+    "Variants": [
+      {
+        "VariantName": "Dada",
+        "EventCode": "ET00519984",
+        "Language": "Telugu",
         "Format": "2D",
         "CityCount": 3
       }
@@ -140,7 +244,7 @@
     "Duration": "2 hrs 44 mins",
     "EventDate": "2026-12-25",
     "isNewEvent": "Y",
-    "CityCount": 2,
+    "CityCount": 3,
     "DefaultEventCode": "ET00526620",
     "Variants": [
       {
@@ -148,29 +252,379 @@
         "EventCode": "ET00526620",
         "Language": "Telugu",
         "Format": "2D",
+        "CityCount": 3
+      }
+    ]
+  },
+  {
+    "Title": "Thagappan",
+    "Poster": "https://in.bmscdn.com/events/moviecard/thagappan-et00523871-1797940008.jpg",
+    "Genres": [
+      "Drama",
+      "Family"
+    ],
+    "Rating": "UA13",
+    "Duration": "2 hrs 22 mins",
+    "EventDate": "2026-12-24",
+    "isNewEvent": "Y",
+    "CityCount": 2,
+    "DefaultEventCode": "ET00523871",
+    "Variants": [
+      {
+        "VariantName": "Thagappan",
+        "EventCode": "ET00523871",
+        "Language": "Tamil",
+        "Format": "2D",
         "CityCount": 2
       }
     ]
   },
   {
-    "Title": "Amba",
-    "Poster": "https://in.bmscdn.com/events/moviecard/amba-et00514117-1795518025.jpg",
+    "Title": "Love Bite",
+    "Poster": "https://in.bmscdn.com/events/moviecard/love-bite-et00526464-1797849271.jpg",
+    "Genres": [
+      "Comedy",
+      "Fantasy",
+      "Horror"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 23 mins",
+    "EventDate": "2026-12-18",
+    "isNewEvent": "N",
+    "CityCount": 2,
+    "DefaultEventCode": "ET00526464",
+    "Variants": [
+      {
+        "VariantName": "Love Bite",
+        "EventCode": "ET00526464",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 2
+      }
+    ]
+  },
+  {
+    "Title": "Mayan - Beyond The Shadows",
+    "Poster": "https://in.bmscdn.com/events/moviecard/mayan--beyond-the-shadows-et00526481-1796107377.jpg",
+    "Genres": [
+      "Action",
+      "Fantasy",
+      "Thriller"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 18 mins",
+    "EventDate": "2026-12-03",
+    "isNewEvent": "N",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00526481",
+    "Variants": [
+      {
+        "VariantName": "Mayan - Beyond The Shadows",
+        "EventCode": "ET00526481",
+        "Language": "Malayalam",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Marriage Party",
+    "Poster": "https://in.bmscdn.com/events/moviecard/marriage-party-et00524625-1793281437.jpg",
+    "Genres": [
+      "Comedy",
+      "Family",
+      "Romantic"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 15 mins",
+    "EventDate": "2026-12-04",
+    "isNewEvent": "N",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00524625",
+    "Variants": [
+      {
+        "VariantName": "Marriage Party",
+        "EventCode": "ET00524625",
+        "Language": "Kannada",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Anna From Mexico",
+    "Poster": "https://in.bmscdn.com/events/moviecard/anna-from-mexico-et00524961-1793602468.jpg",
+    "Genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Romantic"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 18 mins",
+    "EventDate": "2026-12-24",
+    "isNewEvent": "Y",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00524961",
+    "Variants": [
+      {
+        "VariantName": "Anna From Mexico",
+        "EventCode": "ET00524961",
+        "Language": "Kannada",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Moonwalk",
+    "Poster": "https://in.bmscdn.com/events/moviecard/moonwalk-2026-et00482656-1768929181.jpg",
+    "Genres": [
+      "Comedy",
+      "Family",
+      "Musical"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 13 mins",
+    "EventDate": "2026-12-24",
+    "isNewEvent": "Y",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00482656",
+    "Variants": [
+      {
+        "VariantName": "Moonwalk",
+        "EventCode": "ET00482656",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Makkal Kaavalan",
+    "Poster": "https://in.bmscdn.com/events/moviecard/makkal-kaavalan-et00519986-1796282982.jpg",
+    "Genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 26 mins",
+    "EventDate": "2026-12-04",
+    "isNewEvent": "N",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00519986",
+    "Variants": [
+      {
+        "VariantName": "Makkal Kaavalan",
+        "EventCode": "ET00519986",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Dune: Part Three",
+    "Poster": "https://in.bmscdn.com/events/moviecard/dune-part-three-et00491771-1796981405.jpg",
+    "Genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 30 mins",
+    "EventDate": "2026-12-18",
+    "isNewEvent": "N",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00491771",
+    "Variants": [
+      {
+        "VariantName": "Dune: Part Three",
+        "EventCode": "ET00491771",
+        "Language": "English",
+        "Format": "2D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Dune: Part Three (IMAX 2D)",
+        "EventCode": "ET00526290",
+        "Language": "English",
+        "Format": "IMAX 2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Mr Bhaarath",
+    "Poster": "https://in.bmscdn.com/events/moviecard/mr-bhaarath-et00509728-1785328350.jpg",
+    "Genres": [
+      "Action",
+      "Comedy",
+      "Romantic"
+    ],
+    "Rating": "U",
+    "Duration": "2 hrs 13 mins",
+    "EventDate": "2026-12-11",
+    "isNewEvent": "N",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00509728",
+    "Variants": [
+      {
+        "VariantName": "Mr Bhaarath",
+        "EventCode": "ET00509728",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Arivu",
+    "Poster": "https://in.bmscdn.com/events/moviecard/arivu-et00526280-1794569873.jpg",
+    "Genres": [
+      "Drama",
+      "Social"
+    ],
+    "Rating": "UA13",
+    "Duration": "2 hrs 12 mins",
+    "EventDate": "2026-12-11",
+    "isNewEvent": "N",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00526280",
+    "Variants": [
+      {
+        "VariantName": "Arivu",
+        "EventCode": "ET00526280",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Ramayana",
+    "Poster": "https://in.bmscdn.com/events/moviecard/namit-malhotra-s-ramayana-et00523997-1793000094.jpg",
+    "Genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "Rating": "U",
+    "Duration": "3 hrs 15 mins",
+    "EventDate": "2026-11-05",
+    "isNewEvent": "N",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00451914",
+    "Variants": [
+      {
+        "VariantName": "Ramayana (3D)(Tamil)",
+        "EventCode": "ET00523997",
+        "Language": "Tamil",
+        "Format": "3D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Jumanji: Open World",
+    "Poster": "https://in.bmscdn.com/events/moviecard/jumanji-open-world-et00526622-1796908980.jpg",
+    "Genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs ",
+    "EventDate": "2026-12-31",
+    "isNewEvent": "Y",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00493813",
+    "Variants": [
+      {
+        "VariantName": "Jumanji: Open World (3D)",
+        "EventCode": "ET00526622",
+        "Language": "English",
+        "Format": "3D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Jumanji: Open World (3D)(Tamil)",
+        "EventCode": "ET00526708",
+        "Language": "Tamil",
+        "Format": "3D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Vinnaithaandi Varuvaayaa",
+    "Poster": "https://in.bmscdn.com/events/moviecard/vinnaithaandi-varuvaayaa-et00038721-06-11-2020-11-54-16.jpg",
+    "Genres": [
+      "Drama",
+      "Romantic"
+    ],
+    "Rating": "UA",
+    "Duration": "2 hrs 45 mins",
+    "EventDate": "2010-02-26",
+    "isNewEvent": "N",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00038721",
+    "Variants": [
+      {
+        "VariantName": "Vinnaithaandi Varuvaayaa",
+        "EventCode": "ET00038721",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Avira",
+    "Poster": "https://in.bmscdn.com/events/moviecard/avira-et00526469-1795779168.jpg",
+    "Genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "Rating": "UA 7",
+    "Duration": "2 hrs 18 mins",
+    "EventDate": "2026-12-25",
+    "isNewEvent": "Y",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00526469",
+    "Variants": [
+      {
+        "VariantName": "Avira",
+        "EventCode": "ET00526469",
+        "Language": "Tamil",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Kasi Express",
+    "Poster": "https://in.bmscdn.com/events/moviecard/kasi-express-et00526710-1797778421.jpg",
     "Genres": [
       "Drama"
     ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 5 mins",
-    "EventDate": "2026-12-11",
-    "isNewEvent": "N",
-    "CityCount": 2,
-    "DefaultEventCode": "ET00514117",
+    "Rating": "UA13",
+    "Duration": "1 hr 58 mins",
+    "EventDate": "2026-12-24",
+    "isNewEvent": "Y",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00526710",
     "Variants": [
       {
-        "VariantName": "Amba",
-        "EventCode": "ET00514117",
-        "Language": "Gujarati",
+        "VariantName": "Kasi Express",
+        "EventCode": "ET00526710",
+        "Language": "Tamil",
         "Format": "2D",
-        "CityCount": 2
+        "CityCount": 1
       }
     ]
   },
@@ -218,127 +672,6 @@
         "VariantName": "Rendu Aakashalu",
         "EventCode": "ET00526713",
         "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Hubballi Hunters",
-    "Poster": "https://in.bmscdn.com/events/moviecard/hubballi-hunters-et00526535-1796369660.jpg",
-    "Genres": [
-      "Comedy",
-      "Supernatural"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 28 mins",
-    "EventDate": "2026-12-11",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00526535",
-    "Variants": [
-      {
-        "VariantName": "Hubballi Hunters",
-        "EventCode": "ET00526535",
-        "Language": "Kannada",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Anna From Mexico",
-    "Poster": "https://in.bmscdn.com/events/moviecard/anna-from-mexico-et00524961-1793602468.jpg",
-    "Genres": [
-      "Action",
-      "Comedy",
-      "Drama",
-      "Romantic"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 18 mins",
-    "EventDate": "2026-12-24",
-    "isNewEvent": "Y",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00524961",
-    "Variants": [
-      {
-        "VariantName": "Anna From Mexico",
-        "EventCode": "ET00524961",
-        "Language": "Kannada",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Navu Tumba Olleyavaru",
-    "Poster": "https://in.bmscdn.com/events/moviecard/navu-tumba-olleyavaru-et00524809-1793505000.jpg",
-    "Genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "Rating": "UA13",
-    "Duration": "2 hrs 20 mins",
-    "EventDate": "2026-12-18",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00524809",
-    "Variants": [
-      {
-        "VariantName": "Navu Tumba Olleyavaru",
-        "EventCode": "ET00524809",
-        "Language": "Kannada",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Dune: Part Three",
-    "Poster": "https://in.bmscdn.com/events/moviecard/dune-part-three-et00491771-1796981405.jpg",
-    "Genres": [
-      "Action",
-      "Adventure",
-      "Drama",
-      "Sci-Fi"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 30 mins",
-    "EventDate": "2026-12-18",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00491771",
-    "Variants": [
-      {
-        "VariantName": "Dune: Part Three",
-        "EventCode": "ET00491771",
-        "Language": "English",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Athimanoharam",
-    "Poster": "https://in.bmscdn.com/events/moviecard/athimanoharam-et00524933-1793598992.jpg",
-    "Genres": [
-      "Crime",
-      "Drama",
-      "Family",
-      "Thriller"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 59 mins",
-    "EventDate": "2026-12-24",
-    "isNewEvent": "Y",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00524933",
-    "Variants": [
-      {
-        "VariantName": "Athimanoharam",
-        "EventCode": "ET00524933",
-        "Language": "Malayalam",
         "Format": "2D",
         "CityCount": 1
       }
