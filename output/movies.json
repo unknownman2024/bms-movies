@@ -10,7 +10,7 @@
     "Duration": "3 hrs 8 mins",
     "EventDate": "2026-12-24",
     "isNewEvent": "Y",
-    "CityCount": 11,
+    "CityCount": 12,
     "DefaultEventCode": "ET00455480",
     "Variants": [
       {
@@ -18,19 +18,19 @@
         "EventCode": "ET00455480",
         "Language": "Hindi",
         "Format": "2D",
-        "CityCount": 10
+        "CityCount": 11
+      },
+      {
+        "VariantName": "King (4DX)",
+        "EventCode": "ET00526716",
+        "Language": "Hindi",
+        "Format": "4DX",
+        "CityCount": 1
       },
       {
         "VariantName": "King (Telugu)",
         "EventCode": "ET00526667",
         "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 2
-      },
-      {
-        "VariantName": "King (Tamil)",
-        "EventCode": "ET00526666",
-        "Language": "Tamil",
         "Format": "2D",
         "CityCount": 1
       }
@@ -57,7 +57,14 @@
         "EventCode": "ET00439706",
         "Language": "English",
         "Format": "2D",
-        "CityCount": 1
+        "CityCount": 3
+      },
+      {
+        "VariantName": "Avengers: Doomsday (3D)",
+        "EventCode": "ET00526289",
+        "Language": "English",
+        "Format": "3D",
+        "CityCount": 6
       },
       {
         "VariantName": "Avengers: Doomsday (3D)(Hindi)",
@@ -67,51 +74,30 @@
         "CityCount": 5
       },
       {
-        "VariantName": "Avengers: Doomsday (3D)",
-        "EventCode": "ET00526289",
-        "Language": "English",
-        "Format": "3D",
-        "CityCount": 4
-      },
-      {
         "VariantName": "Avengers: Doomsday (Hindi)",
         "EventCode": "ET00508619",
         "Language": "Hindi",
         "Format": "2D",
+        "CityCount": 3
+      },
+      {
+        "VariantName": "Avengers: Doomsday (MS - Infinity Vision)(4DX 3D)(Hindi)",
+        "EventCode": "ET00526321",
+        "Language": "Hindi",
+        "Format": "MS INFVSN 4DX 3D",
         "CityCount": 2
       },
       {
-        "VariantName": "Avengers: Doomsday (3D)(Tamil)",
-        "EventCode": "ET00526291",
-        "Language": "Tamil",
-        "Format": "3D",
-        "CityCount": 2
-      },
-      {
-        "VariantName": "Avengers: Doomsday (3D)(Telugu)",
-        "EventCode": "ET00526400",
-        "Language": "Telugu",
-        "Format": "3D",
-        "CityCount": 2
-      },
-      {
-        "VariantName": "Avengers: Doomsday (MS InfVsn EPIQ 3D)",
-        "EventCode": "ET00526387",
+        "VariantName": "Avengers: Doomsday (MS - Infinity Vision)(4DX 3D)",
+        "EventCode": "ET00526320",
         "Language": "English",
-        "Format": "MS InfVsn EPIQ 3D",
-        "CityCount": 1
+        "Format": "MS INFVSN 4DX 3D",
+        "CityCount": 2
       },
       {
-        "VariantName": "Avengers: Doomsday (Telugu)",
-        "EventCode": "ET00508621",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 1
-      },
-      {
-        "VariantName": "Avengers: Doomsday (MS-Infinity Vsn 3D)(Tamil)",
-        "EventCode": "ET00526312",
-        "Language": "Tamil",
+        "VariantName": "Avengers: Doomsday (MS-Infinity Vsn 3D)(Hindi)",
+        "EventCode": "ET00526315",
+        "Language": "Hindi",
         "Format": "MS INFVSN 3D",
         "CityCount": 1
       },
@@ -123,17 +109,31 @@
         "CityCount": 1
       },
       {
-        "VariantName": "Avengers: Doomsday (MS-Infinity Vsn 3D)(Hindi)",
-        "EventCode": "ET00526315",
+        "VariantName": "Avengers: Doomsday (MS InVsn MX4D)(3D)(Hindi)",
+        "EventCode": "ET00526334",
         "Language": "Hindi",
-        "Format": "MS INFVSN 3D",
+        "Format": "MS INFVSN MX4D 3D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Avengers: Doomsday (MS InVsn MX4D)(3D)",
+        "EventCode": "ET00526331",
+        "Language": "English",
+        "Format": "MS INFVSN MX4D 3D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Avengers: Doomsday (MS - Infinity Vision 2D)(Hindi)",
+        "EventCode": "ET00526317",
+        "Language": "Hindi",
+        "Format": "MS INFVSN 2D",
         "CityCount": 1
       }
     ]
   },
   {
     "Title": "Jumanji: Open World",
-    "Poster": "https://in.bmscdn.com/events/moviecard/jumanji-open-world-et00526756-1798373361.jpg",
+    "Poster": "https://in.bmscdn.com/events/moviecard/jumanji-open-world-et00523469-1796886417.jpg",
     "Genres": [
       "Action",
       "Adventure",
@@ -152,14 +152,14 @@
         "EventCode": "ET00493813",
         "Language": "English",
         "Format": "2D",
-        "CityCount": 1
+        "CityCount": 2
       },
       {
-        "VariantName": "Jumanji: Open World (3D)",
-        "EventCode": "ET00526622",
-        "Language": "English",
-        "Format": "3D",
-        "CityCount": 5
+        "VariantName": "Jumanji: Open World (Hindi)",
+        "EventCode": "ET00523469",
+        "Language": "Hindi",
+        "Format": "2D",
+        "CityCount": 4
       },
       {
         "VariantName": "Jumanji: Open World (3D)(Hindi)",
@@ -169,25 +169,87 @@
         "CityCount": 4
       },
       {
-        "VariantName": "Jumanji: Open World (Hindi)",
-        "EventCode": "ET00523469",
-        "Language": "Hindi",
-        "Format": "2D",
-        "CityCount": 3
+        "VariantName": "Jumanji: Open World (3D)",
+        "EventCode": "ET00526622",
+        "Language": "English",
+        "Format": "3D",
+        "CityCount": 4
       },
       {
-        "VariantName": "Jumanji: Open World (3D)(Telugu)",
-        "EventCode": "ET00526757",
-        "Language": "Telugu",
-        "Format": "3D",
+        "VariantName": "Jumanji: Open World (4DX 3D)(Hindi)",
+        "EventCode": "ET00526778",
+        "Language": "Hindi",
+        "Format": "4DX 3D",
         "CityCount": 2
       },
       {
-        "VariantName": "Jumanji: Open World (Telugu)",
-        "EventCode": "ET00523471",
-        "Language": "Telugu",
-        "Format": "2D",
+        "VariantName": "Jumanji: Open World (4DX 3D)",
+        "EventCode": "ET00526628",
+        "Language": "English",
+        "Format": "4DX 3D",
+        "CityCount": 2
+      },
+      {
+        "VariantName": "Jumanji: Open World (MX4D 3D)",
+        "EventCode": "ET00526630",
+        "Language": "English",
+        "Format": "MX4D 3D",
         "CityCount": 1
+      },
+      {
+        "VariantName": "Jumanji: Open World (MX4D 3D)(Hindi)",
+        "EventCode": "ET00526783",
+        "Language": "Hindi",
+        "Format": "MX4D 3D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Eetha",
+    "Poster": "https://in.bmscdn.com/events/moviecard/eetha-et00502500-1796366075.jpg",
+    "Genres": [
+      "Drama",
+      "Musical"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 52 mins",
+    "EventDate": "2026-12-04",
+    "isNewEvent": "N",
+    "CityCount": 4,
+    "DefaultEventCode": "ET00502500",
+    "Variants": [
+      {
+        "VariantName": "Eetha",
+        "EventCode": "ET00502500",
+        "Language": "Hindi",
+        "Format": "2D",
+        "CityCount": 4
+      }
+    ]
+  },
+  {
+    "Title": "Athimanoharam",
+    "Poster": "https://in.bmscdn.com/events/moviecard/athimanoharam-et00524933-1793598992.jpg",
+    "Genres": [
+      "Crime",
+      "Drama",
+      "Family",
+      "Thriller"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 59 mins",
+    "EventDate": "2026-12-24",
+    "isNewEvent": "Y",
+    "CityCount": 4,
+    "DefaultEventCode": "ET00524933",
+    "Variants": [
+      {
+        "VariantName": "Athimanoharam",
+        "EventCode": "ET00524933",
+        "Language": "Malayalam",
+        "Format": "2D",
+        "CityCount": 4
       }
     ]
   },
@@ -202,7 +264,7 @@
     "Duration": "2 hrs 40 mins",
     "EventDate": "2026-12-24",
     "isNewEvent": "Y",
-    "CityCount": 5,
+    "CityCount": 4,
     "DefaultEventCode": "ET00519984",
     "Variants": [
       {
@@ -210,7 +272,53 @@
         "EventCode": "ET00519984",
         "Language": "Telugu",
         "Format": "2D",
-        "CityCount": 5
+        "CityCount": 4
+      }
+    ]
+  },
+  {
+    "Title": "Amba",
+    "Poster": "https://in.bmscdn.com/events/moviecard/amba-et00514117-1795518025.jpg",
+    "Genres": [
+      "Drama"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 5 mins",
+    "EventDate": "2026-12-11",
+    "isNewEvent": "N",
+    "CityCount": 3,
+    "DefaultEventCode": "ET00514117",
+    "Variants": [
+      {
+        "VariantName": "Amba",
+        "EventCode": "ET00514117",
+        "Language": "Gujarati",
+        "Format": "2D",
+        "CityCount": 3
+      }
+    ]
+  },
+  {
+    "Title": "Jhimma 3",
+    "Poster": "https://in.bmscdn.com/events/moviecard/jhimma-3-et00501318-1797773827.jpg",
+    "Genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 43 mins",
+    "EventDate": "2027-01-01",
+    "isNewEvent": "Y",
+    "CityCount": 3,
+    "DefaultEventCode": "ET00501318",
+    "Variants": [
+      {
+        "VariantName": "Jhimma 3",
+        "EventCode": "ET00501318",
+        "Language": "Marathi",
+        "Format": "2D",
+        "CityCount": 3
       }
     ]
   },
@@ -225,42 +333,12 @@
     "Duration": "2 hrs 38 mins",
     "EventDate": "2026-12-25",
     "isNewEvent": "Y",
-    "CityCount": 4,
+    "CityCount": 3,
     "DefaultEventCode": "ET00518849",
     "Variants": [
       {
         "VariantName": "Irandu Vaanam",
         "EventCode": "ET00518849",
-        "Language": "Tamil",
-        "Format": "2D",
-        "CityCount": 4
-      },
-      {
-        "VariantName": "Irandu Vaanam (EPIQ)",
-        "EventCode": "ET00526722",
-        "Language": "Tamil",
-        "Format": "EPIQ",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Thagappan",
-    "Poster": "https://in.bmscdn.com/events/moviecard/thagappan-et00523871-1797940008.jpg",
-    "Genres": [
-      "Drama",
-      "Family"
-    ],
-    "Rating": "UA13",
-    "Duration": "2 hrs 22 mins",
-    "EventDate": "2026-12-24",
-    "isNewEvent": "Y",
-    "CityCount": 3,
-    "DefaultEventCode": "ET00523871",
-    "Variants": [
-      {
-        "VariantName": "Thagappan",
-        "EventCode": "ET00523871",
         "Language": "Tamil",
         "Format": "2D",
         "CityCount": 3
@@ -304,7 +382,7 @@
     "Duration": "2 hrs 30 mins",
     "EventDate": "2026-12-18",
     "isNewEvent": "N",
-    "CityCount": 3,
+    "CityCount": 2,
     "DefaultEventCode": "ET00491771",
     "Variants": [
       {
@@ -312,43 +390,88 @@
         "EventCode": "ET00491771",
         "Language": "English",
         "Format": "2D",
-        "CityCount": 3
+        "CityCount": 2
       },
       {
         "VariantName": "Dune: Part Three (Hindi)",
         "EventCode": "ET00491775",
         "Language": "Hindi",
         "Format": "2D",
+        "CityCount": 2
+      },
+      {
+        "VariantName": "Dune: Part Three (MX4D)",
+        "EventCode": "ET00526394",
+        "Language": "English",
+        "Format": "MX4D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Dune: Part Three (IMAX 2D)",
+        "EventCode": "ET00526290",
+        "Language": "English",
+        "Format": "IMAX 2D",
+        "CityCount": 1
+      },
+      {
+        "VariantName": "Dune: Part Three (4DX)(Hindi)",
+        "EventCode": "ET00526393",
+        "Language": "Hindi",
+        "Format": "4DX",
         "CityCount": 1
       }
     ]
   },
   {
-    "Title": "Eetha",
-    "Poster": "https://in.bmscdn.com/events/moviecard/eetha-et00502500-1796366075.jpg",
+    "Title": "Vatt Che Vasudevji",
+    "Poster": "https://in.bmscdn.com/events/moviecard/vatt-che-vasudevji-et00526763-1798466572.jpg",
     "Genres": [
-      "Drama",
-      "Musical"
+      "Devotional",
+      "Drama"
     ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 52 mins",
-    "EventDate": "2026-12-04",
-    "isNewEvent": "N",
-    "CityCount": 3,
-    "DefaultEventCode": "ET00502500",
+    "Rating": "U",
+    "Duration": "2 hrs 34 mins",
+    "EventDate": "2027-01-01",
+    "isNewEvent": "Y",
+    "CityCount": 2,
+    "DefaultEventCode": "ET00526763",
     "Variants": [
       {
-        "VariantName": "Eetha",
-        "EventCode": "ET00502500",
-        "Language": "Hindi",
+        "VariantName": "Vatt Che Vasudevji",
+        "EventCode": "ET00526763",
+        "Language": "Gujarati",
         "Format": "2D",
-        "CityCount": 3
+        "CityCount": 2
+      }
+    ]
+  },
+  {
+    "Title": "Super Kaand",
+    "Poster": "https://in.bmscdn.com/events/moviecard/super-kaand-et00513419-1791810128.jpg",
+    "Genres": [
+      "Comedy",
+      "Suspense",
+      "Thriller"
+    ],
+    "Rating": "UA16",
+    "Duration": "2 hrs 14 mins",
+    "EventDate": "2027-01-01",
+    "isNewEvent": "Y",
+    "CityCount": 2,
+    "DefaultEventCode": "ET00513419",
+    "Variants": [
+      {
+        "VariantName": "Super Kaand",
+        "EventCode": "ET00513419",
+        "Language": "Gujarati",
+        "Format": "2D",
+        "CityCount": 2
       }
     ]
   },
   {
     "Title": "Mysaa",
-    "Poster": "https://in.bmscdn.com/events/moviecard/mysaa-et00515083-1788329148.jpg",
+    "Poster": "https://in.bmscdn.com/events/moviecard/mysaa-et00518282-1789966594.jpg",
     "Genres": [
       "Action",
       "Thriller"
@@ -357,185 +480,36 @@
     "Duration": "2 hrs 28 mins",
     "EventDate": "2027-01-01",
     "isNewEvent": "Y",
-    "CityCount": 3,
+    "CityCount": 2,
     "DefaultEventCode": "ET00515083",
     "Variants": [
-      {
-        "VariantName": "Mysaa",
-        "EventCode": "ET00515083",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 2
-      },
       {
         "VariantName": "Mysaa (Hindi)",
         "EventCode": "ET00518282",
         "Language": "Hindi",
         "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Love Bite",
-    "Poster": "https://in.bmscdn.com/events/moviecard/love-bite-et00526464-1797849271.jpg",
-    "Genres": [
-      "Comedy",
-      "Fantasy",
-      "Horror"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 23 mins",
-    "EventDate": "2026-12-18",
-    "isNewEvent": "N",
-    "CityCount": 2,
-    "DefaultEventCode": "ET00526464",
-    "Variants": [
-      {
-        "VariantName": "Love Bite",
-        "EventCode": "ET00526464",
-        "Language": "Tamil",
-        "Format": "2D",
         "CityCount": 2
       }
     ]
   },
   {
-    "Title": "Rendu Aakashalu",
-    "Poster": "https://in.bmscdn.com/events/moviecard/rendu-aakashalu-et00526713-1797920811.jpg",
-    "Genres": [
-      "Drama",
-      "Mystery",
-      "Romantic"
-    ],
-    "Rating": "UA13",
-    "Duration": "2 hrs 38 mins",
-    "EventDate": "2026-12-25",
-    "isNewEvent": "Y",
-    "CityCount": 2,
-    "DefaultEventCode": "ET00526713",
-    "Variants": [
-      {
-        "VariantName": "Rendu Aakashalu",
-        "EventCode": "ET00526713",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 2
-      }
-    ]
-  },
-  {
-    "Title": "Idupu Kayitham",
-    "Poster": "https://in.bmscdn.com/events/moviecard/idupu-kayitham-et00526528-1796300439.jpg",
-    "Genres": [
-      "Comedy",
-      "Drama",
-      "Family",
-      "Romantic"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 41 mins",
-    "EventDate": "2026-12-11",
-    "isNewEvent": "N",
-    "CityCount": 2,
-    "DefaultEventCode": "ET00526528",
-    "Variants": [
-      {
-        "VariantName": "Idupu Kayitham",
-        "EventCode": "ET00526528",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 2
-      }
-    ]
-  },
-  {
-    "Title": "Premaku Namaskaram",
-    "Poster": "https://in.bmscdn.com/events/moviecard/premaku-namaskaram-et00526696-1797514658.jpg",
-    "Genres": [
-      "Drama",
-      "Romantic"
-    ],
-    "Rating": "",
-    "Duration": "-",
-    "EventDate": "2027-01-01",
-    "isNewEvent": "Y",
-    "CityCount": 2,
-    "DefaultEventCode": "ET00526696",
-    "Variants": [
-      {
-        "VariantName": "Premaku Namaskaram",
-        "EventCode": "ET00526696",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 2
-      }
-    ]
-  },
-  {
-    "Title": "VISA: Vintara Saradaga",
-    "Poster": "https://in.bmscdn.com/events/moviecard/visa-vintara-saradaga-et00526720-1797954738.jpg",
-    "Genres": [
-      "Drama"
-    ],
-    "Rating": "",
-    "Duration": "-",
-    "EventDate": "2027-01-01",
-    "isNewEvent": "Y",
-    "CityCount": 2,
-    "DefaultEventCode": "ET00526720",
-    "Variants": [
-      {
-        "VariantName": "VISA: Vintara Saradaga",
-        "EventCode": "ET00526720",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 2
-      }
-    ]
-  },
-  {
-    "Title": "Simhadri (Telugu)",
-    "Poster": "https://in.bmscdn.com/events/moviecard/simhadri-telugu-et00312439-07-07-2021-06-18-39.jpg",
+    "Title": "Mayan - Beyond The Shadows",
+    "Poster": "https://in.bmscdn.com/events/moviecard/mayan--beyond-the-shadows-et00526481-1796107377.jpg",
     "Genres": [
       "Action",
-      "Drama"
-    ],
-    "Rating": "13+",
-    "Duration": "2 hrs 44 mins",
-    "EventDate": "2003-07-09",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00312439",
-    "Variants": [
-      {
-        "VariantName": "Simhadri (Telugu)",
-        "EventCode": "ET00312439",
-        "Language": "Telugu",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Athimanoharam",
-    "Poster": "https://in.bmscdn.com/events/moviecard/athimanoharam-et00524933-1793598992.jpg",
-    "Genres": [
-      "Crime",
-      "Drama",
-      "Family",
+      "Fantasy",
       "Thriller"
     ],
     "Rating": "UA16",
-    "Duration": "2 hrs 59 mins",
-    "EventDate": "2026-12-24",
-    "isNewEvent": "Y",
+    "Duration": "2 hrs 18 mins",
+    "EventDate": "2026-12-03",
+    "isNewEvent": "N",
     "CityCount": 1,
-    "DefaultEventCode": "ET00524933",
+    "DefaultEventCode": "ET00526481",
     "Variants": [
       {
-        "VariantName": "Athimanoharam",
-        "EventCode": "ET00524933",
+        "VariantName": "Mayan - Beyond The Shadows",
+        "EventCode": "ET00526481",
         "Language": "Malayalam",
         "Format": "2D",
         "CityCount": 1
@@ -543,48 +517,72 @@
     ]
   },
   {
-    "Title": "Veera Manikanta",
-    "Poster": "https://in.bmscdn.com/events/moviecard/veera-manikanta-et00526745-1798113565.jpg",
+    "Title": "King of Salangpur",
+    "Poster": "https://in.bmscdn.com/events/moviecard/king-of-salangpur-et00519222-1790499181.jpg",
     "Genres": [
-      "Action",
       "Devotional",
       "Drama"
     ],
-    "Rating": "",
-    "Duration": "-",
-    "EventDate": "2027-01-01",
-    "isNewEvent": "Y",
+    "Rating": "UA16",
+    "Duration": "1 hr 53 mins",
+    "EventDate": "2026-11-27",
+    "isNewEvent": "N",
     "CityCount": 1,
-    "DefaultEventCode": "ET00526745",
+    "DefaultEventCode": "ET00519222",
     "Variants": [
       {
-        "VariantName": "Veera Manikanta",
-        "EventCode": "ET00526745",
-        "Language": "Telugu",
+        "VariantName": "King of Salangpur",
+        "EventCode": "ET00519222",
+        "Language": "Gujarati",
         "Format": "2D",
         "CityCount": 1
       }
     ]
   },
   {
-    "Title": "Jhimma 3",
-    "Poster": "https://in.bmscdn.com/events/moviecard/jhimma-3-et00501318-1797773827.jpg",
+    "Title": "Yeh Prem Mol Liya",
+    "Poster": "https://in.bmscdn.com/events/moviecard/yeh-prem-mol-liya-et00496261-1797178101.jpg",
     "Genres": [
-      "Adventure",
-      "Comedy",
-      "Drama"
+      "Drama",
+      "Family",
+      "Musical",
+      "Romantic"
     ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 43 mins",
-    "EventDate": "2027-01-01",
-    "isNewEvent": "Y",
+    "Rating": "UA13",
+    "Duration": "2 hrs 53 mins",
+    "EventDate": "2026-11-27",
+    "isNewEvent": "N",
     "CityCount": 1,
-    "DefaultEventCode": "ET00501318",
+    "DefaultEventCode": "ET00496261",
     "Variants": [
       {
-        "VariantName": "Jhimma 3",
-        "EventCode": "ET00501318",
-        "Language": "Marathi",
+        "VariantName": "Yeh Prem Mol Liya",
+        "EventCode": "ET00496261",
+        "Language": "Hindi",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Gunmaaster G9",
+    "Poster": "https://in.bmscdn.com/events/moviecard/gunmaaster-g9-et00452908-1797178400.jpg",
+    "Genres": [
+      "Action",
+      "Romantic",
+      "Thriller"
+    ],
+    "Rating": "A",
+    "Duration": "2 hrs 22 mins",
+    "EventDate": "2026-11-27",
+    "isNewEvent": "N",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00452908",
+    "Variants": [
+      {
+        "VariantName": "Gunmaaster G9",
+        "EventCode": "ET00452908",
+        "Language": "Hindi",
         "Format": "2D",
         "CityCount": 1
       }
@@ -615,115 +613,47 @@
     ]
   },
   {
-    "Title": "Sanjog",
-    "Poster": "https://in.bmscdn.com/events/moviecard/sanjog-et00522586-1792135662.jpg",
+    "Title": "Chaal Jeevi Laiye",
+    "Poster": "https://in.bmscdn.com/events/moviecard/chaal-jeevi-laiye-et00093811-15-10-2020-02-46-21.jpg",
     "Genres": [
       "Comedy",
-      "Family",
-      "Romantic"
-    ],
-    "Rating": "UA13",
-    "Duration": "2 hrs 5 mins",
-    "EventDate": "2026-11-27",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00522586",
-    "Variants": [
-      {
-        "VariantName": "Sanjog",
-        "EventCode": "ET00522586",
-        "Language": "Punjabi",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Muqabla",
-    "Poster": "https://in.bmscdn.com/events/moviecard/ET00036088.jpg",
-    "Genres": [
       "Drama"
-    ],
-    "Rating": "",
-    "Duration": "-",
-    "EventDate": "2015-11-27",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00036088",
-    "Variants": [
-      {
-        "VariantName": "Muqabla",
-        "EventCode": "ET00036088",
-        "Language": "Bhojpuri",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Moonwalk",
-    "Poster": "https://in.bmscdn.com/events/moviecard/moonwalk-2026-et00482656-1768929181.jpg",
-    "Genres": [
-      "Comedy",
-      "Family",
-      "Musical"
-    ],
-    "Rating": "UA16",
-    "Duration": "2 hrs 13 mins",
-    "EventDate": "2026-12-24",
-    "isNewEvent": "Y",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00482656",
-    "Variants": [
-      {
-        "VariantName": "Moonwalk",
-        "EventCode": "ET00482656",
-        "Language": "Tamil",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Citizen",
-    "Poster": "https://in.bmscdn.com/events/moviecard/citizen-et00526770-1798546409.jpg",
-    "Genres": [
-      "Drama"
-    ],
-    "Rating": "",
-    "Duration": "-",
-    "EventDate": "2001-06-08",
-    "isNewEvent": "N",
-    "CityCount": 1,
-    "DefaultEventCode": "ET00526770",
-    "Variants": [
-      {
-        "VariantName": "Citizen",
-        "EventCode": "ET00526770",
-        "Language": "Tamil",
-        "Format": "2D",
-        "CityCount": 1
-      }
-    ]
-  },
-  {
-    "Title": "Bairavaa",
-    "Poster": "https://in.bmscdn.com/events/moviecard/bairavaa-et00046078-11-11-2020-05-26-32.jpg",
-    "Genres": [
-      "Action",
-      "Romantic"
     ],
     "Rating": "U",
-    "Duration": "2 hrs 49 mins",
-    "EventDate": "2017-01-12",
+    "Duration": "2 hrs 17 mins",
+    "EventDate": "2019-02-01",
     "isNewEvent": "N",
     "CityCount": 1,
-    "DefaultEventCode": "ET00046078",
+    "DefaultEventCode": "ET00093811",
     "Variants": [
       {
-        "VariantName": "Bairavaa",
-        "EventCode": "ET00046078",
-        "Language": "Tamil",
+        "VariantName": "Chaal Jeevi Laiye",
+        "EventCode": "ET00093811",
+        "Language": "Gujarati",
+        "Format": "2D",
+        "CityCount": 1
+      }
+    ]
+  },
+  {
+    "Title": "Hari Hara Putra",
+    "Poster": "https://in.bmscdn.com/events/moviecard/hari-hara-putra-et00526744-1798113382.jpg",
+    "Genres": [
+      "Action",
+      "Devotional",
+      "Drama"
+    ],
+    "Rating": "",
+    "Duration": "-",
+    "EventDate": "2027-01-01",
+    "isNewEvent": "Y",
+    "CityCount": 1,
+    "DefaultEventCode": "ET00526743",
+    "Variants": [
+      {
+        "VariantName": "Hari Hara Putra (Hindi)",
+        "EventCode": "ET00526744",
+        "Language": "Hindi",
         "Format": "2D",
         "CityCount": 1
       }
